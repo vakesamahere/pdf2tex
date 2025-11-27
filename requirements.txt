@@ -1,0 +1,13 @@
+# Core PDF Parsing and Content Extraction
+pypdf             # For reliable PDF reading and basic text extraction (modern replacement for PyPDF2)
+
+# Image and Graphics Handling
+Pillow           # The Python Imaging Library, used for processing extracted images
+
+# Data Science/ML Utilities (Placeholder for future structure/formula recognition)
+numpy
+pandas
+
+# Optional: Environment and Development Tools
+# ipython                  # Enhanced interactive Python shell (helpful for testing)
+# jupyterlab               # If you plan to use notebooks for prototyping/visualizing structure
